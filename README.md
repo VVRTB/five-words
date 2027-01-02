@@ -8,4 +8,4 @@ No account is needed: progress stays on each learner's own device. It is a stati
 
 Words are in `content/words*.txt`, one per line, with 18 fields separated by `|`. Add new words in a new file, in multiples of five, and never reorder or remove existing ones, because each day is five words by position. Then rebuild:
 
-    python3 content/build.py content/words1.txt content/words2.txt content/words3.txt words.json
+    python3 content/build.py content/words1.txt content/words2.txt content/words3.txt content/words4.txt words.json
